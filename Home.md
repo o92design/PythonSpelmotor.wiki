@@ -1,6 +1,6 @@
 
 ***
-Welcome to the PythonSpelmotor wiki!
+Welcome to the PythonSpelmotor wiki!<br>
 Detta projekt är till för att lära om hur en spelmotor skapas, används och körs.
 ***
 
