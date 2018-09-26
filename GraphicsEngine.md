@@ -1,0 +1,2 @@
+# GraphicsEngine - Ett subsystem som tillhandahåller vad som visas på skärmen
+Detta subsystem fungerar just nu som en wrapper kring [Turtle](https://docs.python.org/3/library/turtle.html) och som styr det mesta.
