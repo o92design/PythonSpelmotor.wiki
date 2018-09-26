@@ -1,5 +1,8 @@
+
+***
 Welcome to the PythonSpelmotor wiki!
 Detta projekt är till för att lära om hur en spelmotor skapas, används och körs.
+***
 
 Spelmotorn bygger för närvarande på Python modulen [Turtle](https://docs.python.org/3/library/turtle.html). 
 Designen bakom motorn är baserad en composite design där objekt skapas och lägger till olika komponenter som
